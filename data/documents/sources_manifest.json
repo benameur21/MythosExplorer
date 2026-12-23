@@ -1,0 +1,47 @@
+{
+  "hesiod_theogony.pdf": {
+    "title": "Theogony (Hesiod)",
+    "mythology": "Mythologie grecque",
+    "language": "en",
+    "author": "Hesiod (trad. Hugh G. Evelyn-White, 1914)",
+    "pages_info": "16 pages",
+    "license": "CC BY-SA 3.0 US / Perseus Digital Library",
+    "source_url": "http://www.perseus.tufts.edu/hopper/text?doc=urn:cts:greekLit:tlg0020.tlg001.perseus-eng1"
+  },
+  "plutarch_isis_osiris_excerpt.pdf": {
+    "title": "De Iside et Osiride — Extrait (Plutarque)",
+    "mythology": "Mythologie égyptienne",
+    "language": "en",
+    "author": "Plutarch (trad. Frank Cole Babbitt, Loeb 1936)",
+    "pages_info": "10 pages (extrait des pages 1 à 10)",
+    "license": "Domaine public",
+    "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/A.html"
+  },
+  "budge_book_of_the_dead_excerpt.pdf": {
+    "title": "The Book of the Dead — Extrait (E. A. Wallis Budge)",
+    "mythology": "Mythologie égyptienne",
+    "language": "en",
+    "author": "Sir E. A. Wallis Budge (1895)",
+    "pages_info": "5 pages (chapitres I–III)",
+    "license": "Domaine public / Project Gutenberg #7145",
+    "source_url": "https://www.gutenberg.org/ebooks/7145"
+  },
+  "snorri_prose_edda_excerpt.pdf": {
+    "title": "The Younger Edda / Prose Edda — Extrait (Snorri Sturluson)",
+    "mythology": "Mythologie nordique",
+    "language": "en",
+    "author": "Snorri Sturluson (trad. Rasmus Björn Anderson, 1879)",
+    "pages_info": "12 pages (Gylfaginning chap. IV–V, VII, IX, XVI–XVII)",
+    "license": "Domaine public / Project Gutenberg #18947",
+    "source_url": "https://www.gutenberg.org/ebooks/18947"
+  },
+  "poetic_edda_voluspa_excerpt.pdf": {
+    "title": "The Elder (Poetic) Edda — Völuspá Extrait",
+    "mythology": "Mythologie nordique",
+    "language": "en",
+    "author": "Sæmundur fróði (trad. Benjamin Thorpe, 1866)",
+    "pages_info": "6 pages (Völuspá / The Vala's Prophecy)",
+    "license": "Domaine public / Project Gutenberg #14726",
+    "source_url": "https://www.gutenberg.org/ebooks/14726"
+  }
+}
