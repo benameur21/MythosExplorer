@@ -164,3 +164,8 @@ Open **[http://localhost:8000](http://localhost:8000)** in your browser. On firs
 ```
 
 *(All 9 checks run offline without requiring a live Groq API key.)*
+
+## 👩‍💻 Author
+
+**Islem Ben Ameur**  
+*Data Science & AI Engineer*
